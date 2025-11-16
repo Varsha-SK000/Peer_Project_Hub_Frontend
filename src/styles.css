@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition font-medium shadow-md hover:shadow-lg;
+  }
+  .btn-secondary {
+    @apply px-4 py-2 bg-slate-200 text-slate-700 rounded-lg hover:bg-slate-300 transition font-medium;
+  }
+  .btn-danger {
+    @apply px-4 py-2 bg-rose-500 text-white rounded-lg hover:bg-rose-600 transition font-medium shadow-md;
+  }
+  .btn-success {
+    @apply px-4 py-2 bg-emerald-500 text-white rounded-lg hover:bg-emerald-600 transition font-medium shadow-md;
+  }
+  .input-field {
+    @apply w-full px-4 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition bg-white text-slate-900 placeholder-slate-500;
+  }
+  .card {
+    @apply border border-slate-200 rounded-lg p-5 shadow-sm hover:shadow-lg transition bg-white hover:border-indigo-300;
+  }
+  .nav-link {
+    @apply text-slate-700 hover:text-indigo-600 font-medium transition;
+  }
+  .badge {
+    @apply inline-block px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-sm font-medium;
+  }
+  .badge-secondary {
+    @apply inline-block px-3 py-1 bg-slate-100 text-slate-700 rounded-full text-sm font-medium;
+  }
+}
